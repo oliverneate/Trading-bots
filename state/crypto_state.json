@@ -351,66 +351,62 @@
    "date": "2026-12-08",
    "equity": 9194.73,
    "benchmark": 46872.0391
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 9194.73,
+   "benchmark": 386.6991
   }
  ],
  "signals": {
-  "BTC-USD": {
-   "rules": -1.0,
-   "ml": 1.0,
-   "llm": null,
-   "reason": "",
-   "score": 0.0,
-   "target": 0.0
-  },
   "ETH-USD": {
    "rules": -1.0,
-   "ml": -0.212,
+   "ml": -0.629,
    "llm": null,
    "reason": "",
-   "score": -0.606,
+   "score": -0.814,
    "target": 0.0
   },
   "SOL-USD": {
    "rules": -1.0,
-   "ml": 0.32,
+   "ml": -0.344,
    "llm": null,
    "reason": "",
-   "score": -0.34,
+   "score": -0.672,
    "target": 0.0
   },
   "BNB-USD": {
    "rules": -1.0,
-   "ml": 1.0,
+   "ml": 0.43,
    "llm": null,
    "reason": "",
-   "score": 0.0,
+   "score": -0.285,
    "target": 0.0
   },
   "XRP-USD": {
    "rules": -1.0,
-   "ml": 0.272,
+   "ml": 0.304,
    "llm": null,
    "reason": "",
-   "score": -0.364,
+   "score": -0.348,
    "target": 0.0
   },
   "ADA-USD": {
    "rules": -1.0,
-   "ml": 0.252,
+   "ml": -0.118,
    "llm": null,
    "reason": "",
-   "score": -0.374,
+   "score": -0.559,
    "target": 0.0
   }
  },
  "started": "2026-11-11",
  "last_prices": {
-  "BTC-USD": 46872.0391,
-  "ETH-USD": 1434.11,
-  "SOL-USD": 59.03,
-  "BNB-USD": 445.1,
-  "XRP-USD": 0.7848,
-  "ADA-USD": 0.1284
+  "ETH-USD": 1427.02,
+  "SOL-USD": 59.79,
+  "BNB-USD": 445.77,
+  "XRP-USD": 0.7879,
+  "ADA-USD": 0.1274
  },
  "weights_used": {
   "rules": 0.5,
