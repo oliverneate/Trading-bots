@@ -281,102 +281,107 @@
    "date": "2026-12-09",
    "equity": 9574.26,
    "benchmark": 81.51
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 9589.21,
+   "benchmark": 98.254
   }
  ],
  "signals": {
   "BHP.AX": {
-   "rules": 0.008,
-   "ml": 0.752,
+   "rules": 0.039,
+   "ml": 0.864,
    "llm": null,
    "reason": "",
-   "score": 0.38,
+   "score": 0.452,
    "target": 0.25
   },
   "CBA.AX": {
    "rules": 0.4,
-   "ml": 0.345,
+   "ml": 0.477,
    "llm": null,
    "reason": "",
-   "score": 0.372,
+   "score": 0.439,
    "target": 0.0
   },
   "CSL.AX": {
    "rules": 1.0,
-   "ml": -0.001,
+   "ml": -0.702,
    "llm": null,
    "reason": "",
-   "score": 0.499,
+   "score": 0.149,
    "target": 0.0
   },
   "NAB.AX": {
-   "rules": -0.673,
-   "ml": -0.165,
+   "rules": -0.692,
+   "ml": 0.153,
    "llm": null,
    "reason": "",
-   "score": -0.419,
+   "score": -0.27,
    "target": 0.0
   },
   "WES.AX": {
    "rules": -0.618,
-   "ml": 0.226,
+   "ml": 0.126,
    "llm": null,
    "reason": "",
-   "score": -0.196,
+   "score": -0.246,
    "target": 0.0
   },
   "MQG.AX": {
-   "rules": 0.641,
-   "ml": 0.827,
+   "rules": 0.666,
+   "ml": 0.754,
    "llm": null,
    "reason": "",
-   "score": 0.734,
+   "score": 0.71,
    "target": 0.25
   },
   "FMG.AX": {
-   "rules": -0.957,
-   "ml": 1.0,
+   "rules": -0.938,
+   "ml": 0.372,
    "llm": null,
    "reason": "",
-   "score": 0.021,
+   "score": -0.283,
    "target": 0.0
   },
   "WDS.AX": {
-   "rules": 0.771,
-   "ml": -0.001,
+   "rules": 0.738,
+   "ml": 0.134,
    "llm": null,
    "reason": "",
-   "score": 0.385,
+   "score": 0.436,
    "target": 0.25
   },
   "TLS.AX": {
    "rules": 1.0,
-   "ml": 0.25,
+   "ml": 0.33,
    "llm": null,
    "reason": "",
-   "score": 0.625,
+   "score": 0.665,
    "target": 0.25
   },
   "RIO.AX": {
-   "rules": -0.927,
-   "ml": 0.591,
+   "rules": -0.896,
+   "ml": 0.853,
    "llm": null,
    "reason": "",
-   "score": -0.168,
+   "score": -0.021,
    "target": 0.0
   }
  },
  "started": "2026-11-11",
  "last_prices": {
-  "BHP.AX": 57.8,
-  "CBA.AX": 172.29,
-  "CSL.AX": 199.49,
-  "NAB.AX": 38.33,
-  "WES.AX": 75.14,
-  "MQG.AX": 236.77,
-  "FMG.AX": 14.22,
-  "WDS.AX": 33.96,
-  "TLS.AX": 5.26,
-  "RIO.AX": 149.63
+  "BHP.AX": 58.57,
+  "CBA.AX": 172.0,
+  "CSL.AX": 195.07,
+  "NAB.AX": 38.01,
+  "WES.AX": 74.88,
+  "MQG.AX": 238.79,
+  "FMG.AX": 14.28,
+  "WDS.AX": 33.67,
+  "TLS.AX": 5.22,
+  "RIO.AX": 152.05
  },
  "weights_used": {
   "rules": 0.5,
