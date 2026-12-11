@@ -286,102 +286,107 @@
    "date": "2026-12-10",
    "equity": 9589.21,
    "benchmark": 98.254
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 9402.82,
+   "benchmark": 79.65
   }
  ],
  "signals": {
   "BHP.AX": {
-   "rules": 0.039,
-   "ml": 0.864,
+   "rules": -0.789,
+   "ml": 0.686,
    "llm": null,
    "reason": "",
-   "score": 0.452,
+   "score": -0.051,
    "target": 0.25
   },
   "CBA.AX": {
-   "rules": 0.4,
-   "ml": 0.477,
+   "rules": 0.383,
+   "ml": -0.182,
    "llm": null,
    "reason": "",
-   "score": 0.439,
+   "score": 0.1,
    "target": 0.0
   },
   "CSL.AX": {
-   "rules": 1.0,
-   "ml": -0.702,
+   "rules": 0.953,
+   "ml": -0.819,
    "llm": null,
    "reason": "",
-   "score": 0.149,
+   "score": 0.067,
    "target": 0.0
   },
   "NAB.AX": {
-   "rules": -0.692,
-   "ml": 0.153,
+   "rules": -0.742,
+   "ml": -0.499,
    "llm": null,
    "reason": "",
-   "score": -0.27,
+   "score": -0.62,
    "target": 0.0
   },
   "WES.AX": {
-   "rules": -0.618,
-   "ml": 0.126,
+   "rules": -0.674,
+   "ml": 0.692,
    "llm": null,
    "reason": "",
-   "score": -0.246,
+   "score": 0.009,
    "target": 0.0
   },
   "MQG.AX": {
-   "rules": 0.666,
-   "ml": 0.754,
+   "rules": -0.151,
+   "ml": 0.268,
    "llm": null,
    "reason": "",
-   "score": 0.71,
+   "score": 0.058,
    "target": 0.25
   },
   "FMG.AX": {
-   "rules": -0.938,
-   "ml": 0.372,
+   "rules": -0.967,
+   "ml": 0.893,
    "llm": null,
    "reason": "",
-   "score": -0.283,
+   "score": -0.037,
    "target": 0.0
   },
   "WDS.AX": {
-   "rules": 0.738,
-   "ml": 0.134,
+   "rules": 0.754,
+   "ml": 0.332,
    "llm": null,
    "reason": "",
-   "score": 0.436,
+   "score": 0.543,
    "target": 0.25
   },
   "TLS.AX": {
    "rules": 1.0,
-   "ml": 0.33,
+   "ml": 0.491,
    "llm": null,
    "reason": "",
-   "score": 0.665,
+   "score": 0.746,
    "target": 0.25
   },
   "RIO.AX": {
-   "rules": -0.896,
-   "ml": 0.853,
+   "rules": -0.914,
+   "ml": 0.38,
    "llm": null,
    "reason": "",
-   "score": -0.021,
+   "score": -0.267,
    "target": 0.0
   }
  },
  "started": "2026-11-11",
  "last_prices": {
-  "BHP.AX": 58.57,
-  "CBA.AX": 172.0,
-  "CSL.AX": 195.07,
-  "NAB.AX": 38.01,
-  "WES.AX": 74.88,
-  "MQG.AX": 238.79,
-  "FMG.AX": 14.28,
-  "WDS.AX": 33.67,
-  "TLS.AX": 5.22,
-  "RIO.AX": 152.05
+  "BHP.AX": 56.3,
+  "CBA.AX": 167.4,
+  "CSL.AX": 193.81,
+  "NAB.AX": 36.69,
+  "WES.AX": 73.56,
+  "MQG.AX": 231.37,
+  "FMG.AX": 13.7,
+  "WDS.AX": 33.17,
+  "TLS.AX": 5.26,
+  "RIO.AX": 147.01
  },
  "weights_used": {
   "rules": 0.5,
