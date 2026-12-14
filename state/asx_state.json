@@ -1,10 +1,10 @@
 {
- "cash": 40.87593808201609,
+ "cash": 82.80325091862505,
  "positions": {
-  "MQG.AX": 10.274876547703808,
   "WDS.AX": 67.7392416576993,
-  "BHP.AX": 41.627133587061216,
-  "TLS.AX": 455.15658171579116
+  "TLS.AX": 455.15658171579116,
+  "CSL.AX": 11.942474522952297,
+  "CBA.AX": 13.83847865866997
  },
  "trades": [
   {
@@ -174,6 +174,38 @@
    "qty": 455.156582,
    "price": 5.2626,
    "value": 2395.32
+  },
+  {
+   "time": "2026-12-14",
+   "symbol": "MQG.AX",
+   "side": "SELL",
+   "qty": 10.274877,
+   "price": 229.0854,
+   "value": 2353.82
+  },
+  {
+   "time": "2026-12-14",
+   "symbol": "BHP.AX",
+   "side": "SELL",
+   "qty": 41.627134,
+   "price": 56.1819,
+   "value": 2338.69
+  },
+  {
+   "time": "2026-12-14",
+   "symbol": "CSL.AX",
+   "side": "BUY",
+   "qty": 11.942475,
+   "price": 194.3171,
+   "value": 2320.63
+  },
+  {
+   "time": "2026-12-14",
+   "symbol": "CBA.AX",
+   "side": "BUY",
+   "qty": 13.838479,
+   "price": 167.6938,
+   "value": 2320.63
   }
  ],
  "history": [
@@ -291,102 +323,107 @@
    "date": "2026-12-11",
    "equity": 9402.82,
    "benchmark": 79.65
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 9268.51,
+   "benchmark": 79.47
   }
  ],
  "signals": {
   "BHP.AX": {
-   "rules": -0.789,
-   "ml": 0.686,
+   "rules": -0.819,
+   "ml": 0.902,
    "llm": null,
    "reason": "",
-   "score": -0.051,
-   "target": 0.25
+   "score": 0.042,
+   "target": 0.0
   },
   "CBA.AX": {
-   "rules": 0.383,
-   "ml": -0.182,
+   "rules": 1.0,
+   "ml": 0.289,
    "llm": null,
    "reason": "",
-   "score": 0.1,
-   "target": 0.0
+   "score": 0.644,
+   "target": 0.25
   },
   "CSL.AX": {
-   "rules": 0.953,
-   "ml": -0.819,
+   "rules": 0.956,
+   "ml": 0.298,
    "llm": null,
    "reason": "",
-   "score": 0.067,
-   "target": 0.0
+   "score": 0.627,
+   "target": 0.25
   },
   "NAB.AX": {
-   "rules": -0.742,
-   "ml": -0.499,
+   "rules": -0.73,
+   "ml": -0.25,
    "llm": null,
    "reason": "",
-   "score": -0.62,
+   "score": -0.49,
    "target": 0.0
   },
   "WES.AX": {
-   "rules": -0.674,
-   "ml": 0.692,
+   "rules": -0.644,
+   "ml": 0.73,
    "llm": null,
    "reason": "",
-   "score": 0.009,
+   "score": 0.043,
    "target": 0.0
   },
   "MQG.AX": {
-   "rules": -0.151,
-   "ml": 0.268,
+   "rules": -0.183,
+   "ml": 0.4,
    "llm": null,
    "reason": "",
-   "score": 0.058,
-   "target": 0.25
+   "score": 0.108,
+   "target": 0.0
   },
   "FMG.AX": {
-   "rules": -0.967,
-   "ml": 0.893,
+   "rules": -1.0,
+   "ml": 1.0,
    "llm": null,
    "reason": "",
-   "score": -0.037,
+   "score": 0.0,
    "target": 0.0
   },
   "WDS.AX": {
-   "rules": 0.754,
-   "ml": 0.332,
+   "rules": 0.618,
+   "ml": 1.0,
    "llm": null,
    "reason": "",
-   "score": 0.543,
+   "score": 0.809,
    "target": 0.25
   },
   "TLS.AX": {
-   "rules": 1.0,
-   "ml": 0.491,
+   "rules": 0.996,
+   "ml": 0.497,
    "llm": null,
    "reason": "",
-   "score": 0.746,
+   "score": 0.747,
    "target": 0.25
   },
   "RIO.AX": {
-   "rules": -0.914,
-   "ml": 0.38,
+   "rules": -0.925,
+   "ml": 0.664,
    "llm": null,
    "reason": "",
-   "score": -0.267,
+   "score": -0.13,
    "target": 0.0
   }
  },
  "started": "2026-11-11",
  "last_prices": {
-  "BHP.AX": 56.3,
-  "CBA.AX": 167.4,
-  "CSL.AX": 193.81,
-  "NAB.AX": 36.69,
-  "WES.AX": 73.56,
-  "MQG.AX": 231.37,
-  "FMG.AX": 13.7,
-  "WDS.AX": 33.17,
-  "TLS.AX": 5.26,
-  "RIO.AX": 147.01
+  "BHP.AX": 56.21,
+  "CBA.AX": 167.61,
+  "CSL.AX": 194.22,
+  "NAB.AX": 36.7,
+  "WES.AX": 73.87,
+  "MQG.AX": 229.2,
+  "FMG.AX": 13.37,
+  "WDS.AX": 31.98,
+  "TLS.AX": 5.23,
+  "RIO.AX": 147.68
  },
  "weights_used": {
   "rules": 0.5,
