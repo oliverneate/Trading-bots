@@ -328,55 +328,60 @@
    "date": "2026-12-14",
    "equity": 9268.51,
    "benchmark": 79.47
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 9106.56,
+   "benchmark": 78.33
   }
  ],
  "signals": {
   "BHP.AX": {
-   "rules": -0.819,
-   "ml": 0.902,
+   "rules": -0.878,
+   "ml": 0.819,
    "llm": null,
    "reason": "",
-   "score": 0.042,
+   "score": -0.03,
    "target": 0.0
   },
   "CBA.AX": {
-   "rules": 1.0,
-   "ml": 0.289,
+   "rules": 0.07,
+   "ml": 0.26,
    "llm": null,
    "reason": "",
-   "score": 0.644,
+   "score": 0.165,
    "target": 0.25
   },
   "CSL.AX": {
-   "rules": 0.956,
-   "ml": 0.298,
+   "rules": 0.915,
+   "ml": 0.082,
    "llm": null,
    "reason": "",
-   "score": 0.627,
+   "score": 0.498,
    "target": 0.25
   },
   "NAB.AX": {
-   "rules": -0.73,
-   "ml": -0.25,
+   "rules": -0.846,
+   "ml": -0.121,
    "llm": null,
    "reason": "",
-   "score": -0.49,
+   "score": -0.483,
    "target": 0.0
   },
   "WES.AX": {
-   "rules": -0.644,
-   "ml": 0.73,
+   "rules": -0.729,
+   "ml": -0.019,
    "llm": null,
    "reason": "",
-   "score": 0.043,
+   "score": -0.374,
    "target": 0.0
   },
   "MQG.AX": {
-   "rules": -0.183,
-   "ml": 0.4,
+   "rules": -0.246,
+   "ml": 0.789,
    "llm": null,
    "reason": "",
-   "score": 0.108,
+   "score": 0.271,
    "target": 0.0
   },
   "FMG.AX": {
@@ -388,24 +393,24 @@
    "target": 0.0
   },
   "WDS.AX": {
-   "rules": 0.618,
+   "rules": -0.175,
    "ml": 1.0,
    "llm": null,
    "reason": "",
-   "score": 0.809,
+   "score": 0.413,
    "target": 0.25
   },
   "TLS.AX": {
-   "rules": 0.996,
-   "ml": 0.497,
+   "rules": 0.995,
+   "ml": 0.405,
    "llm": null,
    "reason": "",
-   "score": 0.747,
+   "score": 0.7,
    "target": 0.25
   },
   "RIO.AX": {
-   "rules": -0.925,
-   "ml": 0.664,
+   "rules": -0.975,
+   "ml": 0.715,
    "llm": null,
    "reason": "",
    "score": -0.13,
@@ -414,16 +419,16 @@
  },
  "started": "2026-11-11",
  "last_prices": {
-  "BHP.AX": 56.21,
-  "CBA.AX": 167.61,
-  "CSL.AX": 194.22,
-  "NAB.AX": 36.7,
-  "WES.AX": 73.87,
-  "MQG.AX": 229.2,
-  "FMG.AX": 13.37,
-  "WDS.AX": 31.98,
-  "TLS.AX": 5.23,
-  "RIO.AX": 147.68
+  "BHP.AX": 54.99,
+  "CBA.AX": 161.57,
+  "CSL.AX": 192.2,
+  "NAB.AX": 35.21,
+  "WES.AX": 72.15,
+  "MQG.AX": 222.115,
+  "FMG.AX": 13.385,
+  "WDS.AX": 31.28,
+  "TLS.AX": 5.215,
+  "RIO.AX": 144.595
  },
  "weights_used": {
   "rules": 0.5,
