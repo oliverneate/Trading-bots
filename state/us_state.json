@@ -1,10 +1,10 @@
 {
- "cash": 0.0,
+ "cash": 214.49586237392805,
  "positions": {
   "COST": 2.155638699785638,
   "AAPL": 6.596482596822545,
-  "META": 3.484907803556109,
-  "AMZN": 8.280774346854525
+  "AMZN": 8.280774346854525,
+  "XOM": 14.679999724677465
  },
  "trades": [
   {
@@ -278,6 +278,22 @@
    "qty": 8.280774,
    "price": 252.4161,
    "value": 2090.2
+  },
+  {
+   "time": "2026-12-22",
+   "symbol": "META",
+   "side": "SELL",
+   "qty": 3.484908,
+   "price": 731.674,
+   "value": 2549.82
+  },
+  {
+   "time": "2026-12-22",
+   "symbol": "XOM",
+   "side": "BUY",
+   "qty": 14.68,
+   "price": 158.7493,
+   "value": 2330.44
   }
  ],
  "history": [
@@ -415,102 +431,107 @@
    "date": "2026-12-18",
    "equity": 9144.22,
    "benchmark": 727.39
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 9314.44,
+   "benchmark": 728.7
   }
  ],
  "signals": {
   "AAPL": {
-   "rules": 0.692,
-   "ml": 0.369,
+   "rules": 0.738,
+   "ml": 0.526,
    "llm": null,
    "reason": "",
-   "score": 0.531,
+   "score": 0.632,
    "target": 0.25
   },
   "MSFT": {
-   "rules": 0.524,
-   "ml": 0.639,
+   "rules": 0.552,
+   "ml": 0.732,
    "llm": null,
    "reason": "",
-   "score": 0.582,
+   "score": 0.642,
    "target": 0.0
   },
   "NVDA": {
-   "rules": -0.96,
-   "ml": 0.392,
+   "rules": -0.975,
+   "ml": 0.712,
    "llm": null,
    "reason": "",
-   "score": -0.284,
+   "score": -0.132,
    "target": 0.0
   },
   "AMZN": {
-   "rules": 0.739,
-   "ml": 0.099,
+   "rules": 0.859,
+   "ml": 0.317,
    "llm": null,
    "reason": "",
-   "score": 0.419,
+   "score": 0.588,
    "target": 0.25
   },
   "GOOGL": {
-   "rules": -0.988,
-   "ml": -0.008,
+   "rules": -0.901,
+   "ml": -0.118,
    "llm": null,
    "reason": "",
-   "score": -0.498,
+   "score": -0.51,
    "target": 0.0
   },
   "META": {
-   "rules": 0.648,
-   "ml": 1.0,
+   "rules": 0.679,
+   "ml": -0.023,
    "llm": null,
    "reason": "",
-   "score": 0.824,
-   "target": 0.25
+   "score": 0.328,
+   "target": 0.0
   },
   "JPM": {
-   "rules": -0.4,
-   "ml": 1.0,
+   "rules": -0.315,
+   "ml": 0.485,
    "llm": null,
    "reason": "",
-   "score": 0.3,
+   "score": 0.085,
    "target": 0.0
   },
   "XOM": {
-   "rules": -0.142,
-   "ml": 0.425,
+   "rules": 0.679,
+   "ml": 0.612,
    "llm": null,
    "reason": "",
-   "score": 0.141,
-   "target": 0.0
+   "score": 0.646,
+   "target": 0.25
   },
   "UNH": {
-   "rules": -0.224,
-   "ml": -0.065,
+   "rules": -0.212,
+   "ml": 0.621,
    "llm": null,
    "reason": "",
-   "score": -0.145,
+   "score": 0.204,
    "target": 0.0
   },
   "COST": {
    "rules": 1.0,
-   "ml": 0.497,
+   "ml": 0.617,
    "llm": null,
    "reason": "",
-   "score": 0.748,
+   "score": 0.809,
    "target": 0.25
   }
  },
  "started": "2026-11-10",
  "last_prices": {
-  "AAPL": 337.76,
-  "MSFT": 452.15,
-  "NVDA": 141.22,
-  "AMZN": 264.38,
-  "GOOGL": 282.49,
-  "META": 712.46,
-  "JPM": 304.23,
-  "XOM": 154.31,
-  "UNH": 347.28,
-  "COST": 1041.02
+  "AAPL": 341.54,
+  "MSFT": 458.91,
+  "NVDA": 134.93,
+  "AMZN": 272.83,
+  "GOOGL": 289.92,
+  "META": 732.04,
+  "JPM": 307.5,
+  "XOM": 158.67,
+  "UNH": 344.11,
+  "COST": 1047.7
  },
  "weights_used": {
   "rules": 0.5,
