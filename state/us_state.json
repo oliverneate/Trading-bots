@@ -515,42 +515,42 @@
  "signals": {
   "AAPL": {
    "rules": 0.739,
-   "ml": 0.458,
+   "ml": 0.453,
    "llm": null,
    "reason": "",
-   "score": 0.598,
+   "score": 0.596,
    "target": 0.25
   },
   "MSFT": {
    "rules": 0.525,
-   "ml": 0.363,
+   "ml": 0.322,
    "llm": null,
    "reason": "",
-   "score": 0.444,
+   "score": 0.424,
    "target": 0.0
   },
   "NVDA": {
    "rules": -0.952,
-   "ml": 0.408,
+   "ml": 0.443,
    "llm": null,
    "reason": "",
-   "score": -0.272,
+   "score": -0.254,
    "target": 0.0
   },
   "AMZN": {
    "rules": 0.866,
-   "ml": 0.369,
+   "ml": 0.364,
    "llm": null,
    "reason": "",
-   "score": 0.617,
+   "score": 0.615,
    "target": 0.25
   },
   "GOOGL": {
    "rules": -0.91,
-   "ml": 0.197,
+   "ml": 0.208,
    "llm": null,
    "reason": "",
-   "score": -0.357,
+   "score": -0.351,
    "target": 0.0
   },
   "META": {
@@ -563,26 +563,26 @@
   },
   "JPM": {
    "rules": -0.323,
-   "ml": 0.277,
+   "ml": 0.319,
    "llm": null,
    "reason": "",
-   "score": -0.023,
+   "score": -0.002,
    "target": 0.0
   },
   "XOM": {
    "rules": 0.708,
-   "ml": 0.441,
+   "ml": 0.439,
    "llm": null,
    "reason": "",
-   "score": 0.575,
+   "score": 0.574,
    "target": 0.0
   },
   "UNH": {
    "rules": -0.206,
-   "ml": 0.013,
+   "ml": 0.018,
    "llm": null,
    "reason": "",
-   "score": -0.096,
+   "score": -0.094,
    "target": 0.0
   },
   "COST": {
