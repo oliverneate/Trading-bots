@@ -448,74 +448,82 @@
  "signals": {
   "BHP.AX": {
    "rules": 0.066,
-   "ml": 0.724,
+   "ml": 0.571,
    "llm": null,
    "reason": "",
-   "score": 0.395,
+   "score": 0.318,
    "target": 0.25
   },
   "CBA.AX": {
    "rules": 0.062,
-   "ml": 0.075,
-   "llm": null,
-   "reason": "",
-   "score": 0.069,
-   "target": 0.0
-  },
-  "CSL.AX": {
-   "rules": 0.929,
-   "ml": -0.397,
+   "ml": 0.469,
    "llm": null,
    "reason": "",
    "score": 0.266,
    "target": 0.0
   },
-  "WES.AX": {
-   "rules": -0.642,
-   "ml": -0.052,
+  "CSL.AX": {
+   "rules": 0.929,
+   "ml": -0.422,
    "llm": null,
    "reason": "",
-   "score": -0.347,
+   "score": 0.254,
+   "target": 0.0
+  },
+  "NAB.AX": {
+   "rules": -0.84,
+   "ml": -0.08,
+   "llm": null,
+   "reason": "",
+   "score": -0.46,
+   "target": 0.0
+  },
+  "WES.AX": {
+   "rules": -0.642,
+   "ml": -0.119,
+   "llm": null,
+   "reason": "",
+   "score": -0.38,
    "target": 0.0
   },
   "MQG.AX": {
    "rules": -0.186,
-   "ml": 0.905,
+   "ml": 0.666,
    "llm": null,
    "reason": "",
-   "score": 0.36,
+   "score": 0.24,
    "target": 0.25
   },
   "FMG.AX": {
    "rules": -0.884,
-   "ml": 0.349,
+   "ml": 0.736,
    "llm": null,
    "reason": "",
-   "score": -0.267,
+   "score": -0.074,
    "target": 0.0
   },
   "WDS.AX": {
    "rules": 0.788,
-   "ml": -0.171,
+   "ml": 0.158,
    "llm": null,
    "reason": "",
-   "score": 0.308,
+   "score": 0.473,
    "target": 0.25
   },
   "TLS.AX": {
    "rules": 1.0,
-   "ml": -0.342,
+   "ml": -0.279,
    "llm": null,
    "reason": "",
-   "score": 0.329,
+   "score": 0.361,
    "target": 0.25
   },
   "RIO.AX": {
    "rules": -0.869,
-   "ml": 0.302,
+   "ml": 0.63,
    "llm": null,
    "reason": "",
-   "score": -0.284,
+   "score": -0.12,
    "target": 0.0
   }
  },
@@ -524,6 +532,7 @@
   "BHP.AX": 58.66,
   "CBA.AX": 161.1,
   "CSL.AX": 199.85,
+  "NAB.AX": 35.87,
   "WES.AX": 75.38,
   "MQG.AX": 233.87,
   "FMG.AX": 14.4,
